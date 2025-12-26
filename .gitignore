@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+
+# Docusaurus build outputs
+build/
+docusaurus.config.js.backup
+.cache/
+
+# Environment variables
+.env*
+.env*.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# Temporary folders
+tmp/
+temp/
+
+# Editor specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local configuration
+config/
+secrets/
+
+# Docusaurus specific
+docs/api/
+docs/assets/
+docs/blog/
+docs/docs/
+docs/src/
+docs/static/
+docs/docusaurus.config.js
+docs/package.json
+docs/package-lock.json
+docs/yarn.lock
+docs/pnpm-lock.yaml
+docs/bun.lockb
